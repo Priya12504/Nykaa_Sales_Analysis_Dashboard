@@ -65,3 +65,17 @@ This project was inspired by and built while following a guided case study/tutor
 
 ## 📄 License
 Licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
+
+## 📁 Repository Structure
+```text
+├── Data/
+│   ├── Channels.csv
+│   ├── Customers.csv
+│   ├── Orders.csv
+│   └── Products.csv
+├── dashboard_preview.png
+├── dax_measures.md
+├── LICENSE
+├── Nykaa Analysis Dashboard Report.pdf
+├── Nykaa Dashboard.pbix
+└── README.md
