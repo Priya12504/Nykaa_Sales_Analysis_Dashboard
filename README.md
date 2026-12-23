@@ -1,6 +1,6 @@
 # 💄✨ Nykaa Sales & Customer Retention Analysis (Power BI)
 
-![Nykaa Sales Analysis Dashboard](<img width="1107" height="629" alt="image" src="https://github.com/user-attachments/assets/6d1a6d70-573e-4905-891d-a3727bbe3d79" />
+(<img width="1107" height="629" alt="image" src="https://github.com/user-attachments/assets/6d1a6d70-573e-4905-891d-a3727bbe3d79" />
 )
 
 ## 🎯 1. Business Problem
