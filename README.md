@@ -1,7 +1,6 @@
 # 💄✨ Nykaa Sales & Customer Retention Analysis (Power BI)
 
-(<img width="1107" height="629" alt="image" src="https://github.com/user-attachments/assets/6d1a6d70-573e-4905-891d-a3727bbe3d79" />
-)
+<img width="1107" height="629" alt="image" src="https://github.com/user-attachments/assets/6d1a6d70-573e-4905-891d-a3727bbe3d79" />
 
 ## 🎯 1. Business Problem
 New customers are not placing a second order at the desired rate. This project analyzes customer acquisition, welcome offers, product categories, and order behavior to help the **Growth Manager and CMO** decide the **January–March (Q1) budget**—specifically which channels and offers to prioritize.
