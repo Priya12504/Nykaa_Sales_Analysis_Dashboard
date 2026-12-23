@@ -54,3 +54,14 @@ Built using a star-schema style model across 4 CSV files:
 All 6 core metrics—`New Customers`, `Repeat Customers`, `Repeat Rate`, `Sales`, `Total Orders`, and `CAC`—are stored inside a dedicated `all_measures` table.
 
 👉 **[View the full DAX formulas and formatting notes in `dax_measures.md`](dax_measures.md)**
+
+---
+
+## 🛠️ Tools Used
+Power BI Desktop • Excel / CSV • GitHub
+
+## 🙏 Acknowledgments
+This project was inspired by and built while following a guided case study/tutorial by **WsCube Tech**, with custom dashboard design, and documentation added for portfolio presentation.
+
+## 📄 License
+Licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
